@@ -5,6 +5,11 @@ body {
     box-sizing: border-box;
 }
 
+.site {
+    display: flex;
+    flex-direction: column;
+}
+
 ul {
     display: flex;
     gap: 16px;
@@ -17,8 +22,7 @@ ul {
     justify-content: flex-end;
     align-items: center;
     background-color: #1F2937;
-    padding-left: 150px;
-    padding-right: 150px;
+    padding: 0px 152px 0px 152px;
 }
 
 .header-logo {
@@ -30,7 +34,7 @@ ul {
 .hero-section {
     display: flex;
     justify-content: stretch;
-    padding: 50px 150px 100px 150px;
+    padding: 48px 152px 96px 152px;
     background-color: #1F2937;
     border: 1px solid red;
 }
@@ -47,4 +51,13 @@ ul {
     border: 1px solid red;
     width: fit-content;
     height: fit-content;
+}
+
+.footer {
+    display: flex;
+    justify-content: center;
+    margin-top: auto;
+    background-color: #1F2937;
+    color: rgb(193, 189, 189);
+    padding: 24px 80px 24px 80px;
 }
