@@ -26,3 +26,25 @@ ul {
     font-size: 24px;
     color: #F9FAF8;
 }
+
+.hero-section {
+    display: flex;
+    justify-content: stretch;
+    padding: 50px 150px 100px 150px;
+    background-color: #1F2937;
+    border: 1px solid red;
+}
+
+.hero-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    color: #F9FAF8;
+    border: 1px solid red;
+}
+
+.hero-img {
+    border: 1px solid red;
+    width: fit-content;
+    height: fit-content;
+}
