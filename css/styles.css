@@ -25,7 +25,7 @@ ul {
     justify-content: flex-end;
     align-items: center;
     background-color: #1F2937;
-    padding: 0px 200px 0px 200px;
+    padding: 16px 200px 0px 200px;
 }
 
 .header-logo {
@@ -69,11 +69,6 @@ ul {
     width: 96px;
     padding: 8px;
     margin-top: 8px;
-}
-
-.hero-image {
-    /* border: 1px solid red; */
-    flex: 1;
 }
 
 .quote-section {
@@ -145,4 +140,40 @@ ul {
     background-color: #1F2937;
     color: rgb(193, 189, 189);
     padding: 24px 80px 24px 80px;
+}
+
+.information-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 64px 216px 64px 216px;
+}
+
+.information-header {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 900;
+}
+
+.img-carousel {
+    display: flex;
+    padding: 32px;
+    gap: 32px;
+}
+
+.i {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 150px;
+}
+
+.img {
+    border-radius: 8px;
+    border: 5px solid #3882F6;
+}
+
+.info-subtext {
+    color: rgb(169, 165, 165);
+    padding-top: 8px;
 }
